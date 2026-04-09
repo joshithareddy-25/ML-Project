@@ -5,8 +5,8 @@ import time
 import signal
 
 def run():
-    # Detect Python path with pandas/sklearn
-    python_path = "/Users/abhi/miniconda3/bin/python"
+    # Detect Python path
+    python_path = sys.executable
     
     print("Starting ML Paradigm Decision Support System...")
     
